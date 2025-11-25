@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Maxearch",
+  "description": "An intelligent document search tool allowing users to query PDFs, Excel sheets, and text documents using Gemini's multimodal capabilities.",
+  "requestFramePermissions": []
+}
